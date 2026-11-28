@@ -1,0 +1,6 @@
+{
+  "name": "مسابقه خانوادگی آگاه مدیا",
+  "description": "وب‌اپلیکیشن مسابقه خانوادگی آگاه مدیا به مناسبت ولادت امام حسین (ع) همراه با آزمون زمان‌دار ۲۰ سؤالی، جوایز ویژه و پنل مدیریت برگزارکننده.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
